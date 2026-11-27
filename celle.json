@@ -4720,13 +4720,13 @@
    46.0
   ],
   "chunk": 4194304,
-  "mb": 86,
-  "date": "2026-11-02",
+  "mb": 92,
+  "date": "2026-11-27",
   "parts": [
    {
     "key": "base",
     "file": "base.pmtiles",
-    "size": 60399758,
+    "size": 60518283,
     "n": 15
    },
    {
@@ -4738,13 +4738,13 @@
    {
     "key": "offroad",
     "file": "offroad.pmtiles",
-    "size": 11680271,
-    "n": 3
+    "size": 17217176,
+    "n": 5
    },
    {
     "key": "poi",
     "file": "poi.json",
-    "size": 889141,
+    "size": 1686561,
     "n": 1
    }
   ],
@@ -4752,13 +4752,18 @@
   "nav": {
    "files": [
     {
+     "file": "nav-E10_N40.rd5",
+     "name": "E10_N40.rd5",
+     "size": 1365319
+    },
+    {
      "file": "nav-E10_N45.rd5",
      "name": "E10_N45.rd5",
-     "size": 11687183
+     "size": 18068595
     }
    ],
-   "mb": 12,
-   "date": "2026-11-02 07:49",
+   "mb": 19,
+   "date": "2026-11-27 17:45",
    "brouter": "0b3506c"
   }
  },
